@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;}
+body{
+    margin: 0%;
+    /*height:95vh ;*/
+    background-color: black;
+    color:#00FFBD ;
+    box-sizing: border-box;
+    strong{ color: #C1FF00;}
+    strong1{color:#3E00FF;}
+    strong2{ color: #FF3E00};}
+.titulo-destaque{
+    color: blueviolet;}
+.flexboxmain{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 5% 13%;}
+.flexparafotos {
+  display: flex;
+  flex-direction: column;
+  width: 300px;}
+.caixatexto{
+    width: 615px;
+    flex-direction: column;
+    gap: 40px;}
+.caixatitulo{
+font-size: 37px;
+font-family: 'Krona One', sans-serif;;}
+.caixaparagrafo{
+    color: #00FFBD;
+    font-size: 21px;
+    font-family: 'Montserrat', sans-serif;}
+.caixabotoes{
+    display: flex; /* função para adaptar o conteudo para diferentes tamanho de tela*/
+    flex-direction: column; /* função que permite escolher a organização dos blocos, no caso coloquei em colunas (na vertical)*/
+    justify-content: space-between; /* função que define qual o tamanho, tipo e ordem de espaço que quero entre meus containers*/
+    text-align:center;/* função que colocar o conteudo alinhado no centro (normalmente o padrão é o alinhamento de texto da esqueda para a direita)*/
+    line-height: 35px;
+    border-radius: 8px;/* função que arredonda as bordas*/
+    align-items: center;
+    box-sizing: border-box;
+    gap: 13px;}   
+.caixabotoeslink{
+    display: flex;
+    align-items: center;/* para caixa = alinhas os quadrados (botoes) no centro*/
+    gap: 13px;
+    justify-content: center; /* para conteudo = coloca os elementos de dentro do quadrado (botão)para o centro, eles começam em "row" (esquerda)*/
+    font-size: 27px; 
+    color:#265D80;
+    width: 300px;
+    height: 40px;
+    border-radius: 8px; 
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Krona One', sans-serif;
+    font-size: 18px;
+    border: 2px solid #265D80;}
+.caixabotoeslink:hover{
+    background-color:beige;}
+.caixabotoeslink img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;}
+.rodape{
+    background-color:#265D80;
+    text-align: center;
+    color: black;
+    padding: 17px 28;}
+.cabecalho{
+    background-color:blueviolet;
+    padding:14px 20px ;}
+.cabecalhomenu {
+    color: black;
+}
+.cabecalhomenuancora{
+    color: black;
+    text-decoration: none;
+    font-family:'Monteserrat', sans-serif ;
+    font-size: 18;
+    font-weight: 500;}
